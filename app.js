@@ -2569,12 +2569,12 @@ function initTerminal() {
     `,
     'papers': `
 <span class="term-text-cyan">Publications & Preprints (2026):</span>
-  [1] <a href="https://arxiv.org/abs/2609.39277" target="_blank" style="color:var(--accent-purple);text-decoration:underline;">arXiv:2609.39277</a>
+  [1] <a href="https://arxiv.org/abs/2609.39277" target="_blank" style="color:var(--accent-purple);text-decoration:underline;">arXiv:2609.39277</a> &bull; <span style="color:var(--accent-emerald);">Accepted at ICLR</span>
       <strong>A Tilted Bowl Is Not a Slippery Slope: Compressing Looped Models</strong>
-      Steven Kolawole*, Pearse Jim*, Opegbemi M. Busoye, Glory Bagai, Virginia Smith (ML Collective, CMU).
+      Steven Kolawole*, Pearse Jim*, Opegbemi M. Busoye, Glory Bagai, Virginia Smith (ML Collective, CMU). *Co-first author.
   [2] <a href="https://arxiv.org/abs/2606.26488" target="_blank" style="color:var(--accent-purple);text-decoration:underline;">arXiv:2606.26488</a>
       <strong>What Survives When You Compress a Recursive Reasoner for the Edge?</strong>
-      Pearse Jim*, Steven Kolawole*, Opegbemi M. Busoye, Glory Bagai, Virginia Smith (ML Collective, CMU).
+      Pearse Jim*, Steven Kolawole*, Opegbemi M. Busoye, Glory Bagai, Virginia Smith (ML Collective, CMU). *Co-first author.
   [3] <strong>Why Large Language Models Fail for Hausa Educational Content: Cascading Errors</strong>
       Pearse Jim (First Author) &bull; WiML @ ICML 2026 & ICBINB @ ICLR 2026.
   [4] <strong>Remix, Don’t Expand: Context-Aware Embedding Routing</strong>
@@ -2678,10 +2678,10 @@ function initPublicationsAndBibtex() {
   const bibtexEntries = {
     'kolawole2026tilted': {
       title: 'BibTeX: A Tilted Bowl Is Not a Slippery Slope: Compressing Looped Models',
-      bib: `@article{kolawole2026tilted,
+      bib: `@inproceedings{kolawole2026tilted,
   title     = {A Tilted Bowl Is Not a Slippery Slope: Compressing Looped Models},
   author    = {Kolawole, Steven and Jim, Pearse and Busoye, Opegbemi M. and Bagai, Glory and Smith, Virginia},
-  journal   = {arXiv preprint arXiv:2609.39277},
+  booktitle = {International Conference on Learning Representations (ICLR)},
   year      = {2026},
   url       = {https://arxiv.org/abs/2609.39277}
 }`
