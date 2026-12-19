@@ -2569,7 +2569,7 @@ function initTerminal() {
     `,
     'papers': `
 <span class="term-text-cyan">Publications & Preprints (2026):</span>
-  [1] <a href="https://arxiv.org/abs/2609.39277" target="_blank" style="color:var(--accent-purple);text-decoration:underline;">arXiv:2609.39277</a> &bull; <span style="color:var(--accent-emerald);">Accepted at ICLR</span>
+  [1] <a href="https://arxiv.org/abs/2609.39277" target="_blank" style="color:var(--accent-purple);text-decoration:underline;">arXiv:2609.39277</a>
       <strong>A Tilted Bowl Is Not a Slippery Slope: Compressing Looped Models</strong>
       Steven Kolawole*, Pearse Jim*, Opegbemi M. Busoye, Glory Bagai, Virginia Smith (ML Collective, CMU). *Co-first author.
   [2] <a href="https://arxiv.org/abs/2606.26488" target="_blank" style="color:var(--accent-purple);text-decoration:underline;">arXiv:2606.26488</a>
@@ -2678,10 +2678,10 @@ function initPublicationsAndBibtex() {
   const bibtexEntries = {
     'kolawole2026tilted': {
       title: 'BibTeX: A Tilted Bowl Is Not a Slippery Slope: Compressing Looped Models',
-      bib: `@inproceedings{kolawole2026tilted,
+      bib: `@article{kolawole2026tilted,
   title     = {A Tilted Bowl Is Not a Slippery Slope: Compressing Looped Models},
   author    = {Kolawole, Steven and Jim, Pearse and Busoye, Opegbemi M. and Bagai, Glory and Smith, Virginia},
-  booktitle = {International Conference on Learning Representations (ICLR)},
+  journal   = {arXiv preprint arXiv:2609.39277},
   year      = {2026},
   url       = {https://arxiv.org/abs/2609.39277}
 }`
